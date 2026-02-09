@@ -1,0 +1,839 @@
+{
+  "metadata": {
+    "school_name": "LOUIS RUTTEN SHS",
+    "school_number": "0100112",
+    "year": "2025",
+    "total_candidates": 44
+  },
+  "students": [
+    {
+      "index": "0100112001",
+      "name": "CHRISTIANA",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "B3",
+        "MATHEMATICS(ELECT)": "B3",
+        "BIOLOGY": "C4",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "C6"
+      }
+    },
+    {
+      "index": "0100112002",
+      "name": "ISSABELLA",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "B3",
+        "MATHEMATICS(ELECT)": "B2",
+        "BIOLOGY": "A1",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "D7"
+      }
+    },
+    {
+      "index": "0100112003",
+      "name": "JUSTICE",
+      "results": {
+        "SOCIAL STUDIES": "A1",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "A1",
+        "MATHEMATICS(ELECT)": "B3",
+        "BIOLOGY": "B3",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "C4"
+      }
+    },
+    {
+      "index": "0100112004",
+      "name": "EDINA",
+      "results": {
+        "SOCIAL STUDIES": "C6",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "C4",
+        "ECONOMICS": "B3",
+        "BIOLOGY": "C4",
+        "FOODS & NUTRITION": "B2",
+        "MGT IN LIVING": "B2"
+      }
+    },
+    {
+      "index": "0100112005",
+      "name": "AVIO TRACY",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C6",
+        "MATHEMATICS(CORE)": "D7",
+        "INTEGRATED SCIENCE": "C6",
+        "ECONOMICS": "B3",
+        "BIOLOGY": "C5",
+        "FOODS & NUTRITION": "B3",
+        "MGT IN LIVING": "B3"
+      }
+    },
+    {
+      "index": "0100112006",
+      "name": "AYINDOLIMI",
+      "results": {
+        "SOCIAL STUDIES": "C4",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "C6",
+        "GEOGRAPHY": "B2",
+        "MATHEMATICS(ELECT)": "C6",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "D7"
+      }
+    },
+    {
+      "index": "0100112007",
+      "name": ", GEORGE ABANGI",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "C4",
+        "INTEGRATED SCIENCE": "C6",
+        "ECONOMICS": "C6",
+        "GEOGRAPHY": "A1",
+        "GOVERNMENT": "C6",
+        "MATHEMATICS(ELECT)": "F9"
+      }
+    },
+    {
+      "index": "0100112008",
+      "name": "FRANCIS",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "C5",
+        "ECONOMICS": "C4",
+        "GEOGRAPHY": "B3",
+        "GOVERNMENT": "B3",
+        "MATHEMATICS(ELECT)": "B3"
+      }
+    },
+    {
+      "index": "0100112009",
+      "name": "ISRAEL",
+      "results": {
+        "SOCIAL STUDIES": "A1",
+        "ENGLISH LANG": "A1",
+        "MATHEMATICS(CORE)": "A1",
+        "INTEGRATED SCIENCE": "A1",
+        "MATHEMATICS(ELECT)": "A1",
+        "BIOLOGY": "A1",
+        "CHEMISTRY": "B3",
+        "PHYSICS": "B2"
+      }
+    },
+    {
+      "index": "0100112010",
+      "name": "REUBEN",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "A1",
+        "INTEGRATED SCIENCE": "C4",
+        "MATHEMATICS(ELECT)": "B2",
+        "BIOLOGY": "B3",
+        "CHEMISTRY": "C5",
+        "PHYSICS": "C6"
+      }
+    },
+    {
+      "index": "0100112011",
+      "name": "BLESSING",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "C6",
+        "CHRISTIAN REL STUD": "B2",
+        "HISTORY": "A1",
+        "LIT-IN-ENGLISH": "C6",
+        "FRENCH": "C4"
+      }
+    },
+    {
+      "index": "0100112012",
+      "name": ", CALVIN",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "C5",
+        "INTEGRATED SCIENCE": "C5",
+        "ECONOMICS": "C6",
+        "GEOGRAPHY": "C5",
+        "GOVERNMENT": "A1",
+        "MATHEMATICS(ELECT)": "B3"
+      }
+    },
+    {
+      "index": "0100112013",
+      "name": ", MWINTEREBU",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B2",
+        "MATHEMATICS(CORE)": "C4",
+        "INTEGRATED SCIENCE": "C4",
+        "ECONOMICS": "B3",
+        "GEOGRAPHY": "A1",
+        "GOVERNMENT": "B3",
+        "MATHEMATICS(ELECT)": "B3"
+      }
+    },
+    {
+      "index": "0100112014",
+      "name": "TAARIK",
+      "results": {
+        "SOCIAL STUDIES": "C5",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "D7",
+        "CHRISTIAN REL STUD": "C5",
+        "HISTORY": "B3",
+        "LIT-IN-ENGLISH": "E8",
+        "FRENCH": "C6"
+      }
+    },
+    {
+      "index": "0100112015",
+      "name": "ELIJAH",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "A1",
+        "INTEGRATED SCIENCE": "B3",
+        "MATHEMATICS(ELECT)": "B2",
+        "BIOLOGY": "B2",
+        "CHEMISTRY": "B3",
+        "PHYSICS": "B3"
+      }
+    },
+    {
+      "index": "0100112016",
+      "name": "MICHAEL",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B2",
+        "INTEGRATED SCIENCE": "C4",
+        "MATHEMATICS(ELECT)": "B2",
+        "BIOLOGY": "B3",
+        "CHEMISTRY": "C4",
+        "PHYSICS": "C5"
+      }
+    },
+    {
+      "index": "0100112017",
+      "name": "MURSHIDA",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "C6",
+        "ECONOMICS": "B3",
+        "BIOLOGY": "C4",
+        "FOODS & NUTRITION": "B3",
+        "MGT IN LIVING": "B2"
+      }
+    },
+    {
+      "index": "0100112018",
+      "name": "NAFAATI",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "C4",
+        "INTEGRATED SCIENCE": "B3",
+        "MATHEMATICS(ELECT)": "C5",
+        "BIOLOGY": "B3",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "D7"
+      }
+    },
+    {
+      "index": "0100112019",
+      "name": ", ENGNONALA-ANG",
+      "results": {
+        "SOCIAL STUDIES": "C6",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "E8",
+        "ECONOMICS": "D7",
+        "GEOGRAPHY": "D7",
+        "GOVERNMENT": "C5",
+        "MATHEMATICS(ELECT)": "F9"
+      }
+    },
+    {
+      "index": "0100112020",
+      "name": "DERY NICHOLAS",
+      "results": {
+        "SOCIAL STUDIES": "C6",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "E8",
+        "CHRISTIAN REL STUD": "B3",
+        "HISTORY": "B3",
+        "LIT-IN-ENGLISH": "D7",
+        "FRENCH": "B3"
+      }
+    },
+    {
+      "index": "0100112021",
+      "name": "YENNUME",
+      "results": {
+        "SOCIAL STUDIES": "C5",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "D7",
+        "INTEGRATED SCIENCE": "E8",
+        "MATHEMATICS(ELECT)": "D7",
+        "BIOLOGY": "C6",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "E8"
+      }
+    },
+    {
+      "index": "0100112022",
+      "name": ", SHAIBU HAKIDU",
+      "results": {
+        "SOCIAL STUDIES": "C4",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "C5",
+        "INTEGRATED SCIENCE": "C4",
+        "ECONOMICS": "B2",
+        "GEOGRAPHY": "B3",
+        "GOVERNMENT": "B2",
+        "MATHEMATICS(ELECT)": "C6"
+      }
+    },
+    {
+      "index": "0100112023",
+      "name": "PAULINA",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "B2",
+        "MATHEMATICS(CORE)": "C4",
+        "INTEGRATED SCIENCE": "C6",
+        "ECONOMICS": "B2",
+        "GEOGRAPHY": "B2",
+        "GOVERNMENT": "A1",
+        "MATHEMATICS(ELECT)": "B3"
+      }
+    },
+    {
+      "index": "0100112024",
+      "name": "NGMEN-MAALONG",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "C4",
+        "MATHEMATICS(ELECT)": "B2",
+        "BIOLOGY": "B2",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "D7"
+      }
+    },
+    {
+      "index": "0100112025",
+      "name": "IGU",
+      "results": {
+        "SOCIAL STUDIES": "C6",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "E8",
+        "INTEGRATED SCIENCE": "C6",
+        "ECONOMICS": "C5",
+        "BIOLOGY": "D7",
+        "FOODS & NUTRITION": "C4",
+        "MGT IN LIVING": "B3"
+      }
+    },
+    {
+      "index": "0100112026",
+      "name": ", ANDERSON",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C6",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "D7",
+        "ECONOMICS": "B3",
+        "GEOGRAPHY": "B3",
+        "GOVERNMENT": "B3",
+        "MATHEMATICS(ELECT)": "E8"
+      }
+    },
+    {
+      "index": "0100112027",
+      "name": "BLESSING",
+      "results": {
+        "SOCIAL STUDIES": "C5",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "B2",
+        "GEOGRAPHY": "A1",
+        "MATHEMATICS(ELECT)": "B2",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "C6"
+      }
+    },
+    {
+      "index": "0100112028",
+      "name": "ABRAHAM",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "A1",
+        "INTEGRATED SCIENCE": "B3",
+        "MATHEMATICS(ELECT)": "B3",
+        "BIOLOGY": "C4",
+        "CHEMISTRY": "C5",
+        "PHYSICS": "B3"
+      }
+    },
+    {
+      "index": "0100112029",
+      "name": "ARNULF",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B2",
+        "MATHEMATICS(CORE)": "A1",
+        "INTEGRATED SCIENCE": "B2",
+        "MATHEMATICS(ELECT)": "B2",
+        "BIOLOGY": "B2",
+        "CHEMISTRY": "B3",
+        "PHYSICS": "C4"
+      }
+    },
+    {
+      "index": "0100112030",
+      "name": "INAAYA",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "C4",
+        "MATHEMATICS(ELECT)": "C4",
+        "BIOLOGY": "C5",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "E8"
+      }
+    },
+    {
+      "index": "0100112031",
+      "name": "MAJESTA NNAA- ,",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "D7",
+        "INTEGRATED SCIENCE": "E8",
+        "ECONOMICS": "B3",
+        "GEOGRAPHY": "B3",
+        "GOVERNMENT": "B3",
+        "MATHEMATICS(ELECT)": "B3"
+      }
+    },
+    {
+      "index": "0100112032",
+      "name": "PROSPER",
+      "results": {
+        "SOCIAL STUDIES": "C4",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "E8",
+        "INTEGRATED SCIENCE": "C6",
+        "CHRISTIAN REL STUD": "B3",
+        "HISTORY": "B3",
+        "LIT-IN-ENGLISH": "C6",
+        "FRENCH": "C6"
+      }
+    },
+    {
+      "index": "0100112033",
+      "name": "PATIENCE",
+      "results": {
+        "SOCIAL STUDIES": "C6",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "E8",
+        "ECONOMICS": "C5",
+        "BIOLOGY": "D7",
+        "FOODS & NUTRITION": "B3",
+        "MGT IN LIVING": "A1"
+      }
+    },
+    {
+      "index": "0100112034",
+      "name": "NYEE CLIFFORD",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "E8",
+        "ECONOMICS": "C4",
+        "BIOLOGY": "C5",
+        "FOODS & NUTRITION": "B3",
+        "MGT IN LIVING": "B2"
+      }
+    },
+    {
+      "index": "0100112035",
+      "name": "FRANKLIN",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "C6",
+        "GEOGRAPHY": "A1",
+        "MATHEMATICS(ELECT)": "C6",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "E8"
+      }
+    },
+    {
+      "index": "0100112036",
+      "name": "ESTHER",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "F9",
+        "CHRISTIAN REL STUD": "B3",
+        "HISTORY": "A1",
+        "LIT-IN-ENGLISH": "C6",
+        "FRENCH": "C6"
+      }
+    },
+    {
+      "index": "0100112037",
+      "name": "YENNOUNG",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "C4",
+        "INTEGRATED SCIENCE": "C4",
+        "MATHEMATICS(ELECT)": "C4",
+        "BIOLOGY": "B3",
+        "CHEMISTRY": "D7",
+        "PHYSICS": "C6"
+      }
+    },
+    {
+      "index": "0100112038",
+      "name": "JOB",
+      "results": {
+        "SOCIAL STUDIES": "B2",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "C4",
+        "ECONOMICS": "B3",
+        "GEOGRAPHY": "A1",
+        "GOVERNMENT": "B2",
+        "MATHEMATICS(ELECT)": "B2"
+      }
+    },
+    {
+      "index": "0100112039",
+      "name": "DESTINA",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "D7",
+        "MATHEMATICS(ELECT)": "B3",
+        "BIOLOGY": "C4",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "D7"
+      }
+    },
+    {
+      "index": "0100112040",
+      "name": "PRINCESS",
+      "results": {
+        "SOCIAL STUDIES": "C5",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "C6",
+        "INTEGRATED SCIENCE": "C6",
+        "MATHEMATICS(ELECT)": "C6",
+        "BIOLOGY": "C6",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "D7"
+      }
+    },
+    {
+      "index": "0100112041",
+      "name": "ROSALINE",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C4",
+        "MATHEMATICS(CORE)": "B3",
+        "INTEGRATED SCIENCE": "B3",
+        "MATHEMATICS(ELECT)": "C4",
+        "BIOLOGY": "B3",
+        "CHEMISTRY": "C6",
+        "PHYSICS": "C6"
+      }
+    },
+    {
+      "index": "0100112042",
+      "name": ",",
+      "results": {
+        "SOCIAL STUDIES": "C4",
+        "ENGLISH LANG": "C5",
+        "MATHEMATICS(CORE)": "D7",
+        "INTEGRATED SCIENCE": "E8",
+        "ECONOMICS": "C4",
+        "GEOGRAPHY": "C5",
+        "FRENCH": "C6",
+        "MATHEMATICS(ELECT)": "F9"
+      }
+    },
+    {
+      "index": "0100112043",
+      "name": "ISABELLA",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "B3",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "D7",
+        "CHRISTIAN REL STUD": "B2",
+        "HISTORY": "B2",
+        "LIT-IN-ENGLISH": "C6",
+        "FRENCH": "C5"
+      }
+    },
+    {
+      "index": "0100112044",
+      "name": "BONKANSAA",
+      "results": {
+        "SOCIAL STUDIES": "B3",
+        "ENGLISH LANG": "C6",
+        "MATHEMATICS(CORE)": "F9",
+        "INTEGRATED SCIENCE": "D7",
+        "CHRISTIAN REL STUD": "B3",
+        "HISTORY": "B2",
+        "LIT-IN-ENGLISH": "C6",
+        "FRENCH": "C4"
+      }
+    }
+  ],
+  "analysis": {
+    "total_candidates": 44,
+    "students_8_passes": 34,
+    "subject_grades": {
+      "SOCIAL STUDIES": {
+        "A1": 2,
+        "B2": 8,
+        "B3": 21,
+        "C4": 4,
+        "C5": 4,
+        "C6": 5,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "ENGLISH LANG": {
+        "A1": 1,
+        "B2": 3,
+        "B3": 20,
+        "C4": 10,
+        "C5": 7,
+        "C6": 3,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "MATHEMATICS(CORE)": {
+        "A1": 5,
+        "B2": 1,
+        "B3": 9,
+        "C4": 5,
+        "C5": 2,
+        "C6": 9,
+        "D7": 4,
+        "E8": 2,
+        "F9": 7
+      },
+      "INTEGRATED SCIENCE": {
+        "A1": 2,
+        "B2": 2,
+        "B3": 6,
+        "C4": 9,
+        "C5": 2,
+        "C6": 10,
+        "D7": 5,
+        "E8": 7,
+        "F9": 1
+      },
+      "MATHEMATICS(ELECT)": {
+        "A1": 1,
+        "B2": 8,
+        "B3": 9,
+        "C4": 3,
+        "C5": 1,
+        "C6": 4,
+        "D7": 1,
+        "E8": 1,
+        "F9": 3
+      },
+      "BIOLOGY": {
+        "A1": 2,
+        "B2": 3,
+        "B3": 6,
+        "C4": 5,
+        "C5": 3,
+        "C6": 2,
+        "D7": 2,
+        "E8": 0,
+        "F9": 0
+      },
+      "CHEMISTRY": {
+        "A1": 0,
+        "B2": 0,
+        "B3": 3,
+        "C4": 1,
+        "C5": 2,
+        "C6": 7,
+        "D7": 7,
+        "E8": 0,
+        "F9": 0
+      },
+      "PHYSICS": {
+        "A1": 0,
+        "B2": 1,
+        "B3": 2,
+        "C4": 2,
+        "C5": 1,
+        "C6": 5,
+        "D7": 6,
+        "E8": 3,
+        "F9": 0
+      },
+      "ECONOMICS": {
+        "A1": 0,
+        "B2": 2,
+        "B3": 7,
+        "C4": 3,
+        "C5": 2,
+        "C6": 2,
+        "D7": 1,
+        "E8": 0,
+        "F9": 0
+      },
+      "FOODS & NUTRITION": {
+        "A1": 0,
+        "B2": 1,
+        "B3": 4,
+        "C4": 1,
+        "C5": 0,
+        "C6": 0,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "MGT IN LIVING": {
+        "A1": 1,
+        "B2": 3,
+        "B3": 2,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "GEOGRAPHY": {
+        "A1": 5,
+        "B2": 2,
+        "B3": 4,
+        "C4": 0,
+        "C5": 2,
+        "C6": 0,
+        "D7": 1,
+        "E8": 0,
+        "F9": 0
+      },
+      "GOVERNMENT": {
+        "A1": 2,
+        "B2": 2,
+        "B3": 4,
+        "C4": 0,
+        "C5": 1,
+        "C6": 1,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "CHRISTIAN REL STUD": {
+        "A1": 0,
+        "B2": 2,
+        "B3": 4,
+        "C4": 0,
+        "C5": 1,
+        "C6": 0,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "HISTORY": {
+        "A1": 2,
+        "B2": 2,
+        "B3": 3,
+        "C4": 0,
+        "C5": 0,
+        "C6": 0,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      },
+      "LIT-IN-ENGLISH": {
+        "A1": 0,
+        "B2": 0,
+        "B3": 0,
+        "C4": 0,
+        "C5": 0,
+        "C6": 5,
+        "D7": 1,
+        "E8": 1,
+        "F9": 0
+      },
+      "FRENCH": {
+        "A1": 0,
+        "B2": 0,
+        "B3": 1,
+        "C4": 2,
+        "C5": 1,
+        "C6": 4,
+        "D7": 0,
+        "E8": 0,
+        "F9": 0
+      }
+    },
+    "aggregate_distribution": {
+      "6-10": 1,
+      "11-15": 8,
+      "16-20": 13,
+      "21-25": 11,
+      "26-30": 7,
+      "31-35": 3,
+      "36-40": 1,
+      "41+": 0
+    },
+    "pass_counts": {
+      "8": 34,
+      "7": 9,
+      "6": 1
+    },
+    "a1_e8_passes": 341,
+    "a1_c6_passes": 299,
+    "a1_e8_percentage": 96.875,
+    "a1_c6_percentage": 84.94318181818183,
+    "total_subjects": 352
+  }
+}
